@@ -99,14 +99,14 @@
             image_url: suppressedProductImages.has(record.image) ? "" : window.FindoraStagingSite.fileUrl("products", record),
         };
 
-        if (name === "Amazon Prime" && link === "https://link.amazon/A07YzjAQ0") {
+        if (legacy_id === "243" && name === "Amazon Prime") {
             listing.name = "Prime Video";
             listing.description = "Auf Prime Video kannst du Filme und Serien entdecken. Informationen zu verfügbaren Titeln und Kosten findest du beim Anbieter.";
         }
-        if (name === "MYCARBON Digitale Kofferwaage Gepäckwaage Analog" && link === "https://amzn.to/4wTsHkN") {
+        if (legacy_id === "54" && name === "MYCARBON Digitale Kofferwaage Gepäckwaage Analog") {
             listing.name = "MYCARBON Digitale Kofferwaage";
         }
-        if (name === "etro Konsole, Game Stick" && link === "https://link.amazon/B0bo6jgNP") {
+        if (legacy_id === "1795726378986000" && name === "etro Konsole, Game Stick") {
             listing.name = "Retro-Konsole, Game Stick";
         }
         return listing;
